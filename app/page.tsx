@@ -1,5 +1,5 @@
 import CurrentEvents from './current-events';
-import NewYearsEve from './new-years-eve';
+import ReveillonAnnouncement from './reveillon-announcement';
 import ShopPreview from './shop-preview';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -36,7 +36,7 @@ export default function Home(){return <>
     <a className="lightButton" href="/carte">Découvrir la carte</a>
   </div>
 </section>
-<NewYearsEve locale="fr" />
+<ReveillonAnnouncement locale="fr" />
 <section className="section intro" id="carte" tabIndex={-1}>
   <div className="sectionText">
     <span className="eyebrow">01 / À TABLE</span>
