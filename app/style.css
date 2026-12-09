@@ -779,3 +779,26 @@ footer a[aria-label="Chez Lulu sur Instagram"]:focus-visible{outline:2px solid c
 .reveillonPage .newYearRibbon{display:none}
 @media(max-width:850px){.newYearSection{grid-template-columns:1fr;gap:36px;padding:55px 6%}.newYearRibbon{padding:12px 6%;font-size:.72rem}.newYearIntro h2{max-width:12ch}.newYearMenu{padding:28px}}
 @media(max-width:540px){.newYearRibbon{display:block}.newYearRibbon span{display:block;margin-bottom:6px}.newYearRibbon a{display:inline-block}.newYearPrice strong{font-size:2.25rem}}
+
+
+/* Editorial New Year's invitation: lightweight banner + restrained, accessible dialog */
+.reveillonTeaser{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px 7%;background:#742b35;color:#fff9f5;font-size:.81rem;letter-spacing:.025em}
+.reveillonTeaser a{color:inherit;text-decoration:none;border-bottom:1px solid #e8c1be;padding:4px 0;white-space:nowrap;font-weight:600}
+.reveillonTeaser a:hover{color:#f9ddcd}
+.reveillonDialog{border:0;padding:0;width:min(570px,calc(100% - 34px));max-height:min(90dvh,780px);overflow-y:auto;background:#faf5ef;color:#302725;box-shadow:0 20px 85px #130a0b55}
+.reveillonDialog::backdrop{background:#170d0bb0;backdrop-filter:blur(3px)}
+.reveillonDialogInner{position:relative;padding:clamp(35px,5vw,62px);text-align:left;border-top:6px solid #742b35}
+.reveillonDismiss{position:absolute;top:15px;right:17px;display:grid;place-items:center;width:37px;height:37px;border:0;background:transparent;color:#742b35;font-size:2rem;font-weight:300;line-height:1;cursor:pointer}
+.reveillonDismiss:hover{background:#efe2db}
+.reveillonDialogOverline{font-size:.67rem;font-weight:700;letter-spacing:.19em;color:#792517}
+.reveillonDialog h2{font-size:clamp(2.6rem,5vw,4.35rem);line-height:1.04;letter-spacing:-.06em;margin:28px 0 24px;max-width:12ch;font-weight:400}
+.reveillonDialog p{max-width:42ch;font-size:.97rem;line-height:1.7;margin-bottom:12px}
+.reveillonDialogSignoff{font-style:italic;margin-top:8px;color:#742b35}
+.reveillonDialogOffer{display:flex;flex-direction:column;gap:9px;padding:22px 0;border-top:1px solid #dccdc5;margin-top:25px}
+.reveillonDialogOffer strong{font-size:1.04rem;font-weight:600}
+.reveillonDialogOffer span{font-size:.84rem;color:#615b57}
+.reveillonDialogAction{background:#792517;color:white;display:flex;align-items:center;justify-content:space-between;gap:20px;text-decoration:none;padding:17px 20px;min-height:48px;font-size:.9rem}
+.reveillonDialogAction:hover{background:#5e1b14}
+.reveillonDismiss:focus-visible,.reveillonDialogAction:focus-visible,.reveillonTeaser a:focus-visible{outline:2px solid #b17c6d;outline-offset:3px}
+.reveillonPage .newYearSection{min-height:calc(100vh - 190px);background:#f4eee8}
+@media(max-width:600px){.reveillonTeaser{padding:14px 6%;font-size:.72rem;gap:10px}.reveillonDialogInner{padding:42px 28px 32px}.reveillonDialog h2{margin:21px 0;font-size:clamp(2.25rem,10vw,3.55rem)}}
