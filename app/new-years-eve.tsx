@@ -5,8 +5,9 @@ const copy = {
  fr: {
   overline:'31 DÉCEMBRE 2026 · CHEZ LULU',
   event:'Le réveillon chez Lulu.',
-  introduction:'Une dernière soirée ensemble, sans cérémonie.',
-  menu:'MENU DU RÉVEILLON',starter:'Entrée',main:'Plat',dessert:'Dessert',
+  introduction:'Une dernière soirée ensemble, autour d’une belle table. Et toujours sans cérémonie.',
+  menu:'LE MENU DU 31 DÉCEMBRE',welcome:'Pour commencer',starter:'Entrée',main:'Plat',dessert:'Dessert',
+  dish0:'Coupe de crémant de bienvenue · Amuse-bouche maison',
   dish1:'Foie gras de canard, chutney de figues, brioche toastée',
   dish2:'Poularde aux morilles, purée maison, carottes glacées',
   dish3:'Crème brûlée aux marrons et tuiles croustillantes',
@@ -18,7 +19,8 @@ const copy = {
   overline:'31 DECEMBER 2026 · CHEZ LULU',
   event:'New Year’s Eve at Lulu.',
   introduction:'One last evening together, without the fuss.',
-  menu:'NEW YEAR’S EVE MENU',starter:'Starter',main:'Main course',dessert:'Dessert',
+  menu:'NEW YEAR’S EVE MENU',welcome:'To begin',starter:'Starter',main:'Main course',dessert:'Dessert',
+  dish0:'Welcome glass of Crémant · House-made amuse-bouche',
   dish1:'Duck foie gras, fig chutney, toasted brioche',
   dish2:'Poularde with morels, homemade mashed potatoes and glazed carrots',
   dish3:'Chestnut crème brûlée with crisp tuiles',
@@ -30,7 +32,8 @@ const copy = {
   overline:'31 DE DICIEMBRE DE 2026 · CHEZ LULU',
   event:'Nochevieja en Chez Lulu.',
   introduction:'Una última velada juntos, sin ceremonias.',
-  menu:'MENÚ DE NOCHEVIEJA',starter:'Entrante',main:'Plato principal',dessert:'Postre',
+  menu:'MENÚ DE NOCHEVIEJA',welcome:'Para comenzar',starter:'Entrante',main:'Plato principal',dessert:'Postre',
+  dish0:'Copa de crémant de bienvenida · Aperitivo de la casa',
   dish1:'Foie gras de pato, chutney de higos, brioche tostado',
   dish2:'Pularda con colmenillas, puré casero y zanahorias glaseadas',
   dish3:'Crème brûlée de castañas y tejas crujientes',
@@ -42,7 +45,8 @@ const copy = {
   overline:'31 DICEMBRE 2026 · CHEZ LULU',
   event:'Capodanno da Lulu.',
   introduction:'Un’ultima serata insieme, senza cerimonie.',
-  menu:'MENÙ DI CAPODANNO',starter:'Antipasto',main:'Piatto principale',dessert:'Dolce',
+  menu:'MENÙ DI CAPODANNO',welcome:'Per iniziare',starter:'Antipasto',main:'Piatto principale',dessert:'Dolce',
+  dish0:'Calice di crémant di benvenuto · Amuse-bouche della casa',
   dish1:'Foie gras d’anatra, chutney di fichi e brioche tostata',
   dish2:'Poularde con spugnole, purè fatto in casa e carote glassate',
   dish3:'Crème brûlée alle castagne e cialde croccanti',
@@ -73,6 +77,7 @@ export default function NewYearsEve({locale = 'fr'}:{locale?: Locale}){
     </div>
     <div className="newYearMenu">
       <span className="newYearMenuLabel">{t.menu}</span>
+      <div className="newYearCourse"><span>{t.welcome}</span><p>{t.dish0}</p></div>
       <div className="newYearCourse"><span>{t.starter}</span><p>{t.dish1}</p></div>
       <div className="newYearCourse"><span>{t.main}</span><p>{t.dish2}</p></div>
       <div className="newYearCourse"><span>{t.dessert}</span><p>{t.dish3}</p></div>
