@@ -7,12 +7,12 @@ export const mapsHref = 'https://share.google/8RzeyUzkU5rWGT882';
 
 export const openingHours = [
   { day: 'Lundi', hours: '10h–16h' },
-  { day: 'Mardi', hours: '10h–22h' },
+  { day: 'Mardi', hours: '10h–16h' },
   { day: 'Mercredi', hours: '10h–22h' },
-  { day: 'Jeudi', hours: 'Fermé' },
-  { day: 'Vendredi', hours: '10h–22h' },
-  { day: 'Samedi', hours: '10h–23h' },
-  { day: 'Dimanche', hours: '10h–16h' },
+  { day: 'Jeudi', hours: '10h–15h / 17h–22h' },
+  { day: 'Vendredi', hours: '10h–15h / 17h–22h' },
+  { day: 'Samedi', hours: '9h–23h' },
+  { day: 'Dimanche', hours: '9h–16h' },
 ] as const;
 
 export const instagramHref = 'https://www.instagram.com/chezluluavignon/';
