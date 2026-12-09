@@ -40,14 +40,12 @@ const restaurantStructuredData = {
       Lundi: 'Monday', Mardi: 'Tuesday', Mercredi: 'Wednesday',
       Jeudi: 'Thursday', Vendredi: 'Friday', Samedi: 'Saturday', Dimanche: 'Sunday',
     };
-    if (hours === 'Fermé') return [];
-    const [opens,closes] = hours.split('–').map(value => value.replace('h', ':').padEnd(5, '0'));
-    return [{
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: days[day],
-      opens,
-      closes,
-    }];
+    if(hours === 'Fermé') return [];
+    return hours.split(' / ').map(interval => {
+      const [start,end] = interval.split('–');
+      const normalize = (value:string) => value.replace(/^([0-9]{1,2})h$/,(_,h:string)=>h.padStart(2,'0')+':00');
+      return { '@type':'OpeningHoursSpecification',dayOfWeek:days[day],opens:normalize(start),closes:normalize(end) };
+    });
   }),
 };
 
