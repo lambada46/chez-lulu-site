@@ -1,4 +1,5 @@
 import CurrentEvents from './current-events';
+import NewYearsEve from './new-years-eve';
 import ShopPreview from './shop-preview';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -35,6 +36,7 @@ export default function Home(){return <>
     <a className="lightButton" href="/carte">Découvrir la carte</a>
   </div>
 </section>
+<NewYearsEve locale="fr" />
 <section className="section intro" id="carte" tabIndex={-1}>
   <div className="sectionText">
     <span className="eyebrow">01 / À TABLE</span>
@@ -91,7 +93,8 @@ export default function Home(){return <>
     <a className="textLink" href={phoneHref}>Réserver par téléphone : {phone}</a>
     <a className="textLink" href={instagramHref} target="_blank" rel="noopener noreferrer">Instagram @chezluluavignon ↗</a>
   </div>
-  <h3 className="hoursHeading">Horaires d’ouverture</h3>
+  <h3 className="hoursHeading">Horaires de décembre 2026</h3>
+  <p className="decemberHoursNote">Fermeture exceptionnelle les 24 et 25 décembre.</p>
   <dl className="openingHours">
     {openingHours.map(({day,hours}) => <div key={day}><dt>{day}</dt><dd>{hours}</dd></div>)}
   </dl>
