@@ -8,5 +8,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: new URL(localizedHref(locale,path), siteUrl).href,
     alternates: { languages: Object.fromEntries(Object.entries(alternativeLanguages(path)).map(([lang,url])=>[lang,new URL(url,siteUrl).href])) }
   })));
-  return [...translatedPages, { url: new URL('/boutique', siteUrl).href }];
+  return [...translatedPages, { url: new URL('/boutique', siteUrl).href }, { url: new URL('/reveillon', siteUrl).href }];
 }
