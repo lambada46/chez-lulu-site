@@ -1,5 +1,5 @@
 import CurrentEvents from '../current-events';
-import NewYearsEve from '../new-years-eve';
+import ReveillonAnnouncement from '../reveillon-announcement';
 import ShopPreview from '../shop-preview';
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -31,7 +31,7 @@ export default async function LocalizedHome({params}:{params:Promise<{locale:str
      <picture className="heroPhoto"><source media="(max-width: 850px)" srcSet="/images/hero-mobile.png"/><img src="/images/hero-desktop.png" alt="Chez Lulu, café-bistrot in Avignon" fetchPriority="high"/></picture>
      <div className="heroContent"><span className="eyebrow">CHEZ LULU · AVIGNON</span><h1>{t.slogan}</h1><p>{t.hero}</p><a className="lightButton" href={menuHref}>{t.viewMenu}</a></div>
    </section>
-   <NewYearsEve locale={locale} />
+   <ReveillonAnnouncement locale={locale} />
    <section className="section intro" id="carte">
      <div className="sectionText"><span className="eyebrow">01 / {t.atTable}</span><h2>{t.simply}</h2><p>{t.intro}</p><a className="textLink" href={menuHref}>{t.viewMenu}</a></div>
      <div className="introGallery">
