@@ -1,4 +1,5 @@
 import CurrentEvents from '../current-events';
+import NewYearsEve from '../new-years-eve';
 import ShopPreview from '../shop-preview';
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -30,6 +31,7 @@ export default async function LocalizedHome({params}:{params:Promise<{locale:str
      <picture className="heroPhoto"><source media="(max-width: 850px)" srcSet="/images/hero-mobile.png"/><img src="/images/hero-desktop.png" alt="Chez Lulu, café-bistrot in Avignon" fetchPriority="high"/></picture>
      <div className="heroContent"><span className="eyebrow">CHEZ LULU · AVIGNON</span><h1>{t.slogan}</h1><p>{t.hero}</p><a className="lightButton" href={menuHref}>{t.viewMenu}</a></div>
    </section>
+   <NewYearsEve locale={locale} />
    <section className="section intro" id="carte">
      <div className="sectionText"><span className="eyebrow">01 / {t.atTable}</span><h2>{t.simply}</h2><p>{t.intro}</p><a className="textLink" href={menuHref}>{t.viewMenu}</a></div>
      <div className="introGallery">
@@ -48,7 +50,7 @@ export default async function LocalizedHome({params}:{params:Promise<{locale:str
      <article className="pressArticle"><a className="pressBrandLink" href="https://www.ledauphine.com/economie/2026/07/03/chez-lulu-un-nouveau-bistrot-en-ville-faute-de-buvette-au-rocher-des-doms" target="_blank" rel="noopener noreferrer" aria-label="Le Dauphiné Libéré, original article"><span className="pressDauphineLogo">Le Dauphiné <strong>Libéré</strong></span></a><blockquote lang="fr">« nouveau bistrot convivial du centre-ville pour se sentir comme chez soi »</blockquote></article>
      <article className="pressArticle"><a className="pressBrandLink" href="https://www.ledauphine.com/culture-loisirs/2026/07/01/marc-simeliere-expose-dans-le-nouveau-bistrot-chez-lulu" target="_blank" rel="noopener noreferrer" aria-label="Le Dauphiné Libéré, original article"><span className="pressDauphineLogo">Le Dauphiné <strong>Libéré</strong></span></a><blockquote lang="fr">« Marc Simelière expose dans le nouveau bistrot Chez Lulu »</blockquote></article>
    </div></section>
-   <section className="section location" id="infos"><div><span className="eyebrow">06 / {t.find}</span><h2>{t.findTitle}</h2><p>{t.findText} {address}.</p><div className="locationLinks"><a className="textLink" href={mapsHref} target="_blank" rel="noopener noreferrer">{t.directions} ↗</a><a className="textLink" href={phoneHref}>{t.call}: {phone}</a><a className="textLink" href={instagramHref} target="_blank" rel="noopener noreferrer">Instagram @chezluluavignon ↗</a></div><h3 className="hoursHeading">{t.hours}</h3><dl className="openingHours">{days.map(({day,hours})=><div key={day}><dt>{day}</dt><dd>{hours}</dd></div>)}</dl></div>
+   <section className="section location" id="infos"><div><span className="eyebrow">06 / {t.find}</span><h2>{t.findTitle}</h2><p>{t.findText} {address}.</p><div className="locationLinks"><a className="textLink" href={mapsHref} target="_blank" rel="noopener noreferrer">{t.directions} ↗</a><a className="textLink" href={phoneHref}>{t.call}: {phone}</a><a className="textLink" href={instagramHref} target="_blank" rel="noopener noreferrer">Instagram @chezluluavignon ↗</a></div><h3 className="hoursHeading">{locale==='en'?'December 2026 opening hours':locale==='es'?'Horario de diciembre de 2026':'Orari di dicembre 2026'}</h3><p className="decemberHoursNote">{locale==='en'?'Closed on 24 and 25 December.':locale==='es'?'Cerrado el 24 y 25 de diciembre.':'Chiuso il 24 e 25 dicembre.'}</p><dl className="openingHours">{days.map(({day,hours})=><div key={day}><dt>{day}</dt><dd>{hours}</dd></div>)}</dl></div>
    <div className="faq"><h3>{t.faq}</h3><details><summary>{t.qParking}</summary><p>{t.aParking} <a href="https://www.google.com/maps/search/?api=1&query=Parking+des+Halles+Avignon" target="_blank" rel="noopener noreferrer">{t.parkingLink} ↗</a></p></details><details><summary>{t.qBooking}</summary><p>{t.aBooking} <a href={phoneHref}>{phone}</a>.</p></details><details><summary>{t.qVeg}</summary><p>{t.aVeg} <a href={menuHref}>{t.viewMenu}</a>.</p></details><details><summary>{t.qWhere}</summary><p>{t.aWhere} <a href={mapsHref} target="_blank" rel="noopener noreferrer">{t.planRoute} ↗</a>.</p></details></div></section>
  </main>;
 }
